@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channelId": "UCrR-9qug_zHoiBBGTXGP2Hw",
   "channelUrl": "https://www.youtube.com/@FamilyFriendly",
-  "generatedAt": "2026-11-27T21:30:22Z",
+  "generatedAt": "2026-12-05T08:08:41Z",
   "source": "Complete YouTube videos and shorts tabs via yt-dlp; no media downloaded",
   "counts": {
-    "videos": 117,
+    "videos": 118,
     "shorts": 132,
-    "total": 249
+    "total": 250
   },
   "videos": [
     {
@@ -944,6 +944,11 @@
       "id": "h29m_iaEBXA",
       "title": "We Pitched Awful Products To Strangers",
       "isShort": true
+    },
+    {
+      "id": "h6tsN614Ksw",
+      "title": "We Pitched Offensive Video Games To Strangers 2",
+      "isShort": false
     },
     {
       "id": "hBg-TBc2j8k",
