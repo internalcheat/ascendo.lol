@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channelId": "UCrR-9qug_zHoiBBGTXGP2Hw",
   "channelUrl": "https://www.youtube.com/@FamilyFriendly",
-  "generatedAt": "2026-12-06T20:46:24Z",
+  "generatedAt": "2026-12-08T02:24:12Z",
   "source": "Complete YouTube videos and shorts tabs via yt-dlp; no media downloaded",
   "counts": {
     "videos": 118,
-    "shorts": 133,
-    "total": 251
+    "shorts": 134,
+    "total": 252
   },
   "videos": [
     {
@@ -473,6 +473,11 @@
     {
       "id": "Mv_ibe5ZmoU",
       "title": "We Made Offensive Parking Spots",
+      "isShort": true
+    },
+    {
+      "id": "N1jKI1wmJ14",
+      "title": "We Made An Offensive Video Game",
       "isShort": true
     },
     {
@@ -1212,7 +1217,7 @@
     },
     {
       "id": "wZ20GCqesIc",
-      "title": "We Pitched Offensive Plans To Strangers | Best Of 2026",
+      "title": "We Pitched 100 Offensive Ideas To Strangers",
       "isShort": false
     },
     {
