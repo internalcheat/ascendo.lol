@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channelId": "UCrR-9qug_zHoiBBGTXGP2Hw",
   "channelUrl": "https://www.youtube.com/@FamilyFriendly",
-  "generatedAt": "2026-12-08T18:52:53Z",
+  "generatedAt": "2026-12-10T03:25:28Z",
   "source": "Complete YouTube videos and shorts tabs via yt-dlp; no media downloaded",
   "counts": {
     "videos": 118,
-    "shorts": 134,
-    "total": 252
+    "shorts": 135,
+    "total": 253
   },
   "videos": [
     {
@@ -874,6 +874,11 @@
       "id": "ciQoNGKSp-c",
       "title": "Try Not To Laugh: Business Meeting",
       "isShort": false
+    },
+    {
+      "id": "ckmONdoMXto",
+      "title": "She Lets Me Say It 🎶",
+      "isShort": true
     },
     {
       "id": "cpodZLa9Xtw",
